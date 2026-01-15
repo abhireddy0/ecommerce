@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#f5f7fa"/>
+  
+  <!-- Grid pattern -->
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#ddd" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="500" fill="url(#grid)"/>
+  
+  <!-- Headphones - Top Down View -->
+  <!-- Headband -->
+  <ellipse cx="250" cy="150" rx="120" ry="50" fill="#1a1a1a"/>
+  <ellipse cx="250" cy="150" rx="110" ry="40" fill="#2a2a2a"/>
+  
+  <!-- Left ear cup - top view -->
+  <circle cx="130" cy="150" r="55" fill="#1a1a1a"/>
+  <circle cx="130" cy="150" r="45" fill="#3a3a3a"/>
+  <circle cx="120" cy="140" r="15" fill="white" opacity="0.3"/>
+  
+  <!-- Right ear cup - top view -->
+  <circle cx="370" cy="150" r="55" fill="#1a1a1a"/>
+  <circle cx="370" cy="150" r="45" fill="#3a3a3a"/>
+  <circle cx="380" cy="140" r="15" fill="white" opacity="0.3"/>
+  
+  <!-- Connection points -->
+  <line x1="200" y1="100" x2="200" y2="200" stroke="#555" stroke-width="6"/>
+  <line x1="300" y1="100" x2="300" y2="200" stroke="#555" stroke-width="6"/>
+  
+  <!-- Cable entry point -->
+  <path d="M 250 250 L 250 350" stroke="#2a2a2a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="250" cy="360" r="15" fill="#1a1a1a"/>
+  
+  <!-- Adjustment sliders -->
+  <rect x="110" y="220" width="40" height="8" fill="#555" rx="4"/>
+  <rect x="350" y="220" width="40" height="8" fill="#555" rx="4"/>
+  
+  <!-- Text -->
+  <text x="250" y="450" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Top View</text>
+</svg>

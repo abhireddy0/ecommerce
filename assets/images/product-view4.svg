@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#fafbfc"/>
+  
+  <!-- Detailed headphones - Front view with components -->
+  <!-- Main headband -->
+  <path d="M 150 100 Q 250 50, 350 100" stroke="#1a1a1a" stroke-width="30" fill="none" stroke-linecap="round"/>
+  
+  <!-- Left ear cup detailed -->
+  <circle cx="150" cy="200" r="60" fill="#2a2a2a"/>
+  <circle cx="150" cy="200" r="50" fill="#3a3a3a"/>
+  
+  <!-- Left speaker -->
+  <circle cx="150" cy="200" r="35" fill="#1a1a1a"/>
+  <circle cx="150" cy="200" r="28" fill="#4a4a4a"/>
+  
+  <!-- Left speaker detail -->
+  <g stroke="#888" stroke-width="1.5" opacity="0.7">
+    <circle cx="150" cy="200" r="20"/>
+    <circle cx="150" cy="200" r="15"/>
+    <circle cx="150" cy="200" r="10"/>
+  </g>
+  
+  <!-- Right ear cup detailed -->
+  <circle cx="350" cy="200" r="60" fill="#2a2a2a"/>
+  <circle cx="350" cy="200" r="50" fill="#3a3a3a"/>
+  
+  <!-- Right speaker -->
+  <circle cx="350" cy="200" r="35" fill="#1a1a1a"/>
+  <circle cx="350" cy="200" r="28" fill="#4a4a4a"/>
+  
+  <!-- Right speaker detail -->
+  <g stroke="#888" stroke-width="1.5" opacity="0.7">
+    <circle cx="350" cy="200" r="20"/>
+    <circle cx="350" cy="200" r="15"/>
+    <circle cx="350" cy="200" r="10"/>
+  </g>
+  
+  <!-- Left hinges -->
+  <rect x="130" y="120" width="15" height="60" fill="#555" rx="3"/>
+  <circle cx="137.5" cy="125" r="4" fill="#777"/>
+  <circle cx="137.5" cy="170" r="4" fill="#777"/>
+  
+  <!-- Right hinges -->
+  <rect x="355" y="120" width="15" height="60" fill="#555" rx="3"/>
+  <circle cx="362.5" cy="125" r="4" fill="#777"/>
+  <circle cx="362.5" cy="170" r="4" fill="#777"/>
+  
+  <!-- Padding on ear cups -->
+  <ellipse cx="150" cy="260" rx="35" ry="12" fill="#4a4a4a" opacity="0.8"/>
+  <ellipse cx="350" cy="260" rx="35" ry="12" fill="#4a4a4a" opacity="0.8"/>
+  
+  <!-- Microphone boom connector -->
+  <line x1="150" y1="270" x2="150" y2="320" stroke="#2a2a2a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="150" cy="330" r="10" fill="#555"/>
+  
+  <!-- Control buttons area -->
+  <g fill="#666" opacity="0.7">
+    <circle cx="250" cy="90" r="6"/>
+    <circle cx="235" cy="95" r="4"/>
+    <circle cx="265" cy="95" r="4"/>
+  </g>
+  
+  <!-- Shine/reflection -->
+  <ellipse cx="130" cy="160" rx="12" ry="25" fill="white" opacity="0.25"/>
+  <ellipse cx="370" cy="160" rx="12" ry="25" fill="white" opacity="0.25"/>
+  
+  <!-- Text -->
+  <text x="250" y="450" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Detail View</text>
+</svg>

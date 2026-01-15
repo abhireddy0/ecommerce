@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium E-commerce Product Page - Shop Quality Products">
+    <title>Premium Wireless Headphones - E-commerce Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="#">ShopHub</a>
+                    </div>
+                    <nav class="nav-menu">
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">Categories</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="nav-icons">
+                        <a href="#" class="search-icon">
+                            <i class="fas fa-search"></i>
+                        </a>
+                        <a href="#" class="account-icon">
+                            <i class="fas fa-user"></i>
+                        </a>
+                        <a href="#" class="cart-icon" id="cartIcon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="#">Home</a>
+            <span>></span>
+            <a href="#">Electronics</a>
+            <span>></span>
+            <a href="#">Audio</a>
+            <span>></span>
+            <span class="current">Premium Wireless Headphones</span>
+        </div>
+    </div>
+
+    <!-- Main Product Section -->
+    <main class="main-content">
+        <div class="container">
+            <div class="product-container">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="mainImage" src="assets/images/product-main.svg" alt="Premium Wireless Headphones">
+                        <span class="sale-badge">-20%</span>
+                    </div>
+                    <div class="thumbnail-gallery">
+                        <img class="thumbnail active" src="assets/images/product-main.svg" alt="View 1" data-full="assets/images/product-main.svg">
+                        <img class="thumbnail" src="assets/images/product-view2.svg" alt="View 2" data-full="assets/images/product-view2.svg">
+                        <img class="thumbnail" src="assets/images/product-view3.svg" alt="View 3" data-full="assets/images/product-view3.svg">
+                        <img class="thumbnail" src="assets/images/product-view4.svg" alt="View 4" data-full="assets/images/product-view4.svg">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="btn-control prev" id="prevBtn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="btn-control next" id="nextBtn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="product-details">
+                    <!-- Product Title and Rating -->
+                    <div class="product-header">
+                        <h1 class="product-title">Premium Wireless Headphones Pro</h1>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">4.5 out of 5</span>
+                            <span class="review-count">(328 reviews)</span>
+                        </div>
+                    </div>
+
+                    <!-- Price Section -->
+                    <div class="price-section">
+                        <div class="price-display">
+                            <span class="current-price">$299.99</span>
+                            <span class="original-price">$374.99</span>
+                            <span class="discount-percentage">-20%</span>
+                        </div>
+                        <p class="price-note">Free shipping on orders over $50</p>
+                    </div>
+
+                    <!-- Product Features -->
+                    <div class="product-features">
+                        <h3>Key Features</h3>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Active Noise Cancellation (ANC)</li>
+                            <li><i class="fas fa-check"></i> 40-hour Battery Life</li>
+                            <li><i class="fas fa-check"></i> Premium Sound Quality</li>
+                            <li><i class="fas fa-check"></i> Comfortable Design</li>
+                            <li><i class="fas fa-check"></i> Bluetooth 5.0 Connectivity</li>
+                        </ul>
+                    </div>
+
+                    <!-- Color Selection -->
+                    <div class="option-group">
+                        <h3>Color</h3>
+                        <div class="color-options">
+                            <label class="color-option">
+                                <input type="radio" name="color" value="black" checked>
+                                <span class="color-swatch" style="background-color: #000;"></span>
+                                <span>Black</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="color" value="silver">
+                                <span class="color-swatch" style="background-color: #c0c0c0;"></span>
+                                <span>Silver</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="color" value="gold">
+                                <span class="color-swatch" style="background-color: #ffd700;"></span>
+                                <span>Gold</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="color" value="blue">
+                                <span class="color-swatch" style="background-color: #0066cc;"></span>
+                                <span>Blue</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Quantity Selection -->
+                    <div class="option-group">
+                        <h3>Quantity</h3>
+                        <div class="quantity-selector">
+                            <button class="qty-btn minus" id="minusBtn">-</button>
+                            <input type="number" id="quantityInput" min="1" max="10" value="1" readonly>
+                            <button class="qty-btn plus" id="plusBtn">+</button>
+                        </div>
+                        <p class="stock-status"><i class="fas fa-check-circle"></i> In Stock (12 items available)</p>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="btn btn-add-cart" id="addToCartBtn">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-wishlist" id="wishlistBtn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <!-- Additional Info -->
+                    <div class="additional-info">
+                        <div class="info-item">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <h4>Free Shipping</h4>
+                                <p>On orders over $50</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <h4>Easy Returns</h4>
+                                <p>30-day return policy</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Secure Checkout</h4>
+                                <p>100% secure payment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs Section -->
+            <div class="tabs-section">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="description">Description</button>
+                    <button class="tab-btn" data-tab="specifications">Specifications</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews</button>
+                    <button class="tab-btn" data-tab="shipping">Shipping Info</button>
+                </div>
+
+                <!-- Description Tab -->
+                <div class="tab-content active" id="description">
+                    <h2>Product Description</h2>
+                    <p>Experience superior sound quality with our Premium Wireless Headphones Pro. Engineered with cutting-edge technology, these headphones deliver an immersive audio experience whether you're listening to music, podcasts, or taking calls.</p>
+                    <p><strong>Premium Audio Quality:</strong> Advanced drivers provide crisp highs, clear mids, and deep bass for all your favorite music genres.</p>
+                    <p><strong>Active Noise Cancellation:</strong> Enjoy your content without distractions with industry-leading ANC technology that adapts to your environment.</p>
+                    <p><strong>Long Battery Life:</strong> Up to 40 hours of continuous playback on a single charge, ensuring you can use them all week without worry.</p>
+                    <p><strong>Comfortable Design:</strong> Lightweight construction with ergonomic padding ensures all-day comfort for extended use.</p>
+                </div>
+
+                <!-- Specifications Tab -->
+                <div class="tab-content" id="specifications">
+                    <h2>Technical Specifications</h2>
+                    <table class="specs-table">
+                        <tr>
+                            <td class="spec-label">Driver Size</td>
+                            <td>40mm</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Frequency Response</td>
+                            <td>20Hz - 20kHz</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Impedance</td>
+                            <td>32 Ohms</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Bluetooth Version</td>
+                            <td>5.0</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Battery Capacity</td>
+                            <td>3000 mAh</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Charging Time</td>
+                            <td>2 hours</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Weight</td>
+                            <td>250g</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Colors Available</td>
+                            <td>Black, Silver, Gold, Blue</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Warranty</td>
+                            <td>2 Years</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Reviews Tab -->
+                <div class="tab-content" id="reviews">
+                    <h2>Customer Reviews (328 reviews)</h2>
+                    <div class="review-item">
+                        <div class="review-header">
+                            <div>
+                                <h4>Amazing Sound Quality!</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <span class="review-date">2 days ago</span>
+                        </div>
+                        <p class="review-author">By: John Smith</p>
+                        <p class="review-text">These headphones exceeded my expectations! The sound quality is crystal clear, and the noise cancellation works incredibly well. Highly recommend!</p>
+                        <div class="review-helpful">
+                            <button><i class="fas fa-thumbs-up"></i> Helpful (45)</button>
+                        </div>
+                    </div>
+
+                    <div class="review-item">
+                        <div class="review-header">
+                            <div>
+                                <h4>Great comfort for long use</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                            <span class="review-date">1 week ago</span>
+                        </div>
+                        <p class="review-author">By: Sarah Johnson</p>
+                        <p class="review-text">Perfect for long work sessions. The padding is comfortable and the battery lasts forever. Worth every penny!</p>
+                        <div class="review-helpful">
+                            <button><i class="fas fa-thumbs-up"></i> Helpful (32)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shipping Info Tab -->
+                <div class="tab-content" id="shipping">
+                    <h2>Shipping & Delivery</h2>
+                    <div class="shipping-info">
+                        <div class="shipping-option">
+                            <h3>Standard Shipping</h3>
+                            <p><strong>Delivery Time:</strong> 5-7 business days</p>
+                            <p><strong>Cost:</strong> FREE on orders over $50</p>
+                        </div>
+                        <div class="shipping-option">
+                            <h3>Express Shipping</h3>
+                            <p><strong>Delivery Time:</strong> 2-3 business days</p>
+                            <p><strong>Cost:</strong> $9.99</p>
+                        </div>
+                        <div class="shipping-option">
+                            <h3>Overnight Shipping</h3>
+                            <p><strong>Delivery Time:</strong> Next business day</p>
+                            <p><strong>Cost:</strong> $19.99</p>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 2rem;">Return Policy</h3>
+                    <p>We offer a 30-day money-back guarantee. If you're not satisfied with your purchase, simply return it for a full refund.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-cart" id="closeCartBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping:</span>
+                    <span id="shipping">FREE</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+            </div>
+            <button class="btn btn-checkout">Proceed to Checkout</button>
+            <button class="btn btn-continue-shopping" id="continueShopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Notification Toast -->
+    <div class="notification" id="notification">
+        <i class="fas fa-check-circle"></i>
+        <span id="notificationText">Item added to cart!</span>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ShopHub E-commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
